@@ -1,0 +1,1 @@
+Взял e5-small — Precision@3 = 1.00. MiniLM и mpnet на одном вопросе про JWT ошиблись. У e5-small надо писать query:/passage:, зато все 15 ответов верные.
