@@ -1,3 +1,5 @@
+![SEMANTIC CODE SEARCH](docs/hero.svg)
+
 # Semantic Search for Python Code
 
 Study project for comparing embedding models on a Python code corpus.
