@@ -1,19 +1,44 @@
-# Навигатор по смыслу
+# Semantic Search for Python Code
 
-Сравнение embedding-моделей для семантического поиска по Python-коду.
+Study project for comparing embedding models on a Python code corpus.
 
-## Запуск
+## Goal
 
-```powershell
+Evaluate how different embedding models represent and retrieve semantically related code.
+
+## Technologies
+
+- Python
+- Sentence Transformers
+- NumPy
+- scikit-learn
+- Matplotlib
+- Jupyter Notebook
+
+## Installation
+
+```bash
 pip install -r requirements.txt
-python -m notebook starter.ipynb
 ```
 
-В ноутбуке: **Kernel → Restart & Run All**.
+## Run the notebook
 
-## Результаты
+```bash
+jupyter notebook starter.ipynb
+```
 
-- `model_comparison.csv`, `model_comparison.png` — таблица
-- `comparison_chart.png` — сравнение моделей
-- `tsne_plot.png` — t-SNE
-- `вывод.txt` — итог
+Restart the kernel and run all cells.
+
+## Results
+
+The repository contains model comparison tables, charts and a t-SNE visualization.
+
+- `model_comparison.csv`
+- `model_comparison.png`
+- `comparison_chart.png`
+- `tsne_plot.png`
+- `вывод.txt`
+
+## Reproducibility
+
+Use the notebook and the pinned project inputs to reproduce the experiment in the same environment.
